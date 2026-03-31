@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="공학 3계열 컴퓨터 소프트웨어 신입생의 기술 블로그입니다. 학습한 내용과 프로젝트를 기록합니다.">
+  <title>CS Freshman Dev Blog</title>
+  
+  <!-- Google Fonts: Inter and Fira Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Canvas for dynamic background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="app-container">
+    <header class="navbar glass">
+      <div class="logo">
+        <span class="bracket">{</span> Dev.Soyeon <span class="bracket">}</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#blog">Blog</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero fade-in">
+        <div class="hero-content">
+          <p class="greeting">Hello, World! 👋</p>
+          <h1 class="title">
+            I'm a <span class="highlight typing-text"></span><span class="cursor">_</span>
+          </h1>
+          <p class="subtitle">공학 3계열 컴퓨터 소프트웨어 신입생입니다. <br/> 성장하는 과정을 여기에 기록합니다.</p>
+          <div class="cta-group">
+            <a href="#blog" class="btn btn-primary">방명록 남기기</a>
+            <a href="#about" class="btn btn-outline">내 소개 보기</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section slide-up">
+        <h2 class="section-title">01. <span class="highlight">About Me</span></h2>
+        <div class="about-grid">
+          <div class="about-card glass">
+            <h3>🎓 Education</h3>
+            <p>공학 3계열 컴퓨터 소프트웨어 전공 신입생.</p>
+            <p>알고리즘과 웹 개발에 관심이 많습니다.</p>
+          </div>
+          <div class="about-card glass">
+            <h3>💻 Tech Stack</h3>
+            <div class="tags">
+              <span class="tag">C / C++</span>
+              <span class="tag">Python</span>
+              <span class="tag">HTML / CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Posts Section -->
+      <section id="blog" class="blog-section slide-up">
+        <h2 class="section-title">02. <span class="highlight">Recent Posts</span></h2>
+        <div class="posts-grid">
+          
+          <article class="post-card glass">
+            <div class="post-date">2026. 03. 31</div>
+            <h3 class="post-title">나의 첫 코딩 블로그 만들기</h3>
+            <p class="post-excerpt">HTML, CSS, JS를 활용해서 나만의 화려하고 멋진 블로그를 구축해 보았습니다. 다크모드와 글래스모피즘 디자인을 적용했습니다.</p>
+            <a href="#" class="read-more">Read More <span>&rarr;</span></a>
+          </article>
+          
+          <article class="post-card glass">
+            <div class="post-date">2026. 03. 28</div>
+            <h3 class="post-title">C언어 포인터 완벽 이해하기</h3>
+            <p class="post-excerpt">신입생들의 영원한 숙제, 포인터! 메모리 구조와 함께 쉽게 이해하는 방법을 정리해보았습니다.</p>
+            <a href="#" class="read-more">Read More <span>&rarr;</span></a>
+          </article>
+
+          <article class="post-card glass">
+            <div class="post-date">2026. 03. 20</div>
+            <h3 class="post-title">대학교 신입생 첫 주차 회고</h3>
+            <p class="post-excerpt">컴퓨터 소프트웨어 전공 수업을 들으며 느낀 점들과 앞으로의 학습 계획을 세워보았습니다.</p>
+            <a href="#" class="read-more">Read More <span>&rarr;</span></a>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 Soyeon. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
