@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html class="dark" lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>The Ethereal Terminal - CS Student Blog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;family=Space+Grotesk:wght@300;500;700&amp;family=Fira+Code:wght@400;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "on-surface": "#dae2fd",
+                  "tertiary": "#ffc176",
+                  "on-tertiary": "#472a00",
+                  "on-secondary-fixed-variant": "#214b61",
+                  "surface-tint": "#7bd0ff",
+                  "surface-dim": "#0b1326",
+                  "secondary": "#a4cce6",
+                  "on-primary-container": "#004965",
+                  "on-primary-fixed": "#001e2c",
+                  "outline": "#87929a",
+                  "on-tertiary-container": "#613b00",
+                  "on-background": "#dae2fd",
+                  "inverse-on-surface": "#283044",
+                  "on-primary": "#00354a",
+                  "surface-container-lowest": "#060e20",
+                  "surface-container-high": "#222a3d",
+                  "surface": "#0b1326",
+                  "on-tertiary-fixed": "#2a1700",
+                  "on-error-container": "#ffdad6",
+                  "surface-variant": "#2d3449",
+                  "on-secondary": "#023449",
+                  "surface-container": "#171f33",
+                  "background": "#0b1326",
+                  "inverse-primary": "#00668a",
+                  "on-secondary-container": "#92bad4",
+                  "tertiary-container": "#f1a02b",
+                  "outline-variant": "#3e484f",
+                  "secondary-fixed-dim": "#a4cce6",
+                  "on-secondary-fixed": "#001e2c",
+                  "surface-bright": "#31394d",
+                  "secondary-fixed": "#c4e7ff",
+                  "on-error": "#690005",
+                  "primary-fixed-dim": "#7bd0ff",
+                  "error-container": "#93000a",
+                  "on-tertiary-fixed-variant": "#653e00",
+                  "on-primary-fixed-variant": "#004c69",
+                  "tertiary-fixed-dim": "#ffb960",
+                  "tertiary-fixed": "#ffddb8",
+                  "surface-container-highest": "#2d3449",
+                  "surface-container-low": "#131b2e",
+                  "primary-fixed": "#c4e7ff",
+                  "primary-container": "#38bdf8",
+                  "inverse-surface": "#dae2fd",
+                  "on-surface-variant": "#bdc8d1",
+                  "primary": "#8ed5ff",
+                  "error": "#ffb4ab",
+                  "secondary-container": "#214b61"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.125rem",
+                  "lg": "0.25rem",
+                  "xl": "0.5rem",
+                  "full": "0.75rem"
+          },
+          "fontFamily": {
+                  "headline": ["Space Grotesk"],
+                  "body": ["Inter"],
+                  "label": ["Fira Code"]
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+      .glass-panel {
+          background: rgba(19, 27, 46, 0.6);
+          backdrop-filter: blur(12px);
+          border: 1px solid rgba(62, 72, 79, 0.15);
+      }
+      .text-gradient {
+          background: linear-gradient(135deg, #38bdf8 0%, #8ed5ff 100%);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+      }
+      .btn-gradient {
+          background: linear-gradient(135deg, #38bdf8 0%, #8ed5ff 100%);
+      }
+      .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+          vertical-align: middle;
+      }
+      body {
+        min-height: max(884px, 100dvh);
+      }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+
+<header class="fixed top-0 w-full z-50 bg-slate-950/60 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+  <div class="flex items-center gap-3">
+    <span class="material-symbols-outlined text-sky-400" data-icon="terminal">terminal</span>
+    <span class="font-['Fira_Code'] font-bold text-sky-400 text-lg tracking-tight">&lt; STUDENT /&gt;</span>
+  </div>
+  <div class="hidden md:flex gap-8 items-center font-['Space_Grotesk'] tracking-tight">
+    <a class="text-slate-400 hover:text-sky-300 transition-colors duration-300" href="index.html">Home</a>
+    <a class="text-slate-400 hover:text-sky-300 transition-colors duration-300" href="portfolio.html">Stack</a>
+    <a class="text-sky-400 font-bold hover:text-sky-300 transition-colors duration-300" href="articles.html">Articles</a>
+    <a class="text-slate-400 hover:text-sky-300 transition-colors duration-300" href="#">Contact</a>
+  </div>
+  <button class="active:scale-95 transition-transform text-sky-400">
+    <span class="material-symbols-outlined" data-icon="menu">menu</span>
+  </button>
+</header>
+
+<main class="pt-32 pb-40 px-6 max-w-6xl mx-auto">
+  <section class="mb-20">
+    <h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tighter mb-6 leading-[1.1]">
+      Technical <span class="text-gradient">Insights</span><br/>&amp; Logs.
+    </h1>
+    <p class="font-label text-slate-400 max-w-2xl leading-relaxed">
+      Exploring the boundaries of computer science, one block of code at a time. A collection of thoughts on development, academic journey, and modern engineering.
+    </p>
+  </section>
+
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+    <article class="md:col-span-8 group cursor-pointer">
+      <div class="glass-panel rounded-xl overflow-hidden h-full flex flex-col transition-all duration-500 hover:bg-slate-900/80">
+        <div class="aspect-video relative overflow-hidden">
+          <img alt="Coding workspace" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern workspace with laptop showing code, desk setup with blue ambient neon lighting, clean and professional developer aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUtCNJvxkFiL723fGBnvVYsvDJyf_ZD9KjOD6H2YSZpa3PiPUz6Cpc9MnpZ5Neyt30ut9tMKKRAgCCogG7r0mEoptwMcFmi8Vv1l-NMIy_OeVcG2DSTimUB2YfRn6-w-jtwEmj8YWtoWJetpVmEdcHSXkFAaGinyZZGrPFcGrBvWQo2jk6hl7D09_R7nDwnFyhKeRaBWnoesvh3y9M_vbGDVxuLFnewG3I9mz9NdOx4177PyQm2VMf0Q__e6dFXBHEiGvQ4kD6wilN"/>
+          <div class="absolute top-4 left-4">
+            <span class="bg-secondary-container text-on-secondary-container font-label text-[10px] px-3 py-1 rounded-full uppercase tracking-widest">Featured</span>
+          </div>
+        </div>
+        <div class="p-8 flex flex-col flex-grow">
+          <div class="flex items-center gap-4 mb-4">
+            <span class="font-label text-xs text-sky-400">2026. 03. 31</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-outline-variant/30"></span>
+            <span class="font-label text-xs text-slate-500">8 min read</span>
+          </div>
+          <h2 class="text-3xl font-headline font-bold mb-4 group-hover:text-sky-400 transition-colors">나의 첫 코딩 블로그 만들기</h2>
+          <p class="text-slate-400 leading-relaxed mb-8 line-clamp-3">
+            단순한 템플릿을 넘어, 나만의 정체성을 담은 Ethereal Terminal 테마를 기획하고 구현하는 과정을 담았습니다. 디자인 시스템 구축부터 기술 스택 선정까지의 여정을 공유합니다.
+          </p>
+          <div class="mt-auto flex items-center gap-2 font-label text-sky-400 text-sm group-hover:gap-4 transition-all">
+            <span>Read More</span>
+            <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <aside class="md:col-span-4 space-y-6">
+      <div class="glass-panel rounded-xl p-6">
+        <h3 class="font-label text-xs text-slate-500 uppercase tracking-[0.2em] mb-6">Archive Stats</h3>
+        <div class="space-y-4">
+          <div class="flex justify-between items-center">
+            <span class="font-headline text-slate-300">Total Posts</span>
+            <span class="font-label text-sky-400 font-bold">128</span>
+          </div>
+          <div class="w-full h-px bg-outline-variant/10"></div>
+          <div class="flex justify-between items-center">
+            <span class="font-headline text-slate-300">Categories</span>
+            <span class="font-label text-sky-400 font-bold">12</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-panel rounded-xl p-6 overflow-hidden relative group">
+        <div class="relative z-10">
+          <h3 class="font-headline font-bold text-xl mb-2">Join the Terminal</h3>
+          <p class="text-slate-400 text-sm mb-6">Receive technical deep-dives directly in your inbox.</p>
+          <div class="flex flex-col gap-3">
+            <input class="bg-surface-container-high border-none border-b-2 border-outline-variant focus:border-sky-400 focus:ring-0 text-on-surface font-label text-sm p-3 rounded-t-lg transition-colors" placeholder="email@example.com" type="email"/>
+            <button class="btn-gradient text-on-primary-container font-headline font-bold py-3 rounded-xl active:scale-95 transition-transform">Subscribe</button>
+          </div>
+        </div>
+        <span class="material-symbols-outlined absolute -bottom-4 -right-4 text-slate-800 text-8xl opacity-20 pointer-events-none" data-icon="terminal">terminal</span>
+      </div>
+    </aside>
+
+    <article class="md:col-span-6 group cursor-pointer">
+      <div class="glass-panel rounded-xl overflow-hidden h-full flex flex-col transition-all duration-500 hover:bg-slate-900/80">
+        <div class="h-48 relative overflow-hidden bg-slate-900">
+          <img alt="C Programming" class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" data-alt="Extreme close up of computer code on a dark screen with vibrant blue and green syntax highlighting, futuristic digital atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAteK6dUrIrUEK_SIpkZflZu5yIeuvI2MyFzwuRpvz-1_3cc90Nf4Zgd_q17veWxDXAbRe9NbDJWnx2x89W-gmui6OeOKR5XRl8uys0oeJQJPW4SE_RHQZkDuVB9eyo22aF4JN25Uwebt1SiGMpgVlh3Ygmbwy7gjiPp38FjMai6-kEqoT0eRHLNXF3KvvgYjR9KZCqRhflDspU9_Vx_1XUXKlHmj1sRULqz166TM3aV8e0zSohHdJXgSQM-iKjoYkAN77phngUCK-P"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
+        </div>
+        <div class="p-8">
+          <div class="flex items-center gap-4 mb-4">
+            <span class="font-label text-xs text-sky-400">2026. 03. 28</span>
+            <span class="font-label text-xs text-slate-500">15 min read</span>
+          </div>
+          <h2 class="text-2xl font-headline font-bold mb-4 group-hover:text-sky-400 transition-colors">C언어 포인터 완벽 이해하기</h2>
+          <p class="text-slate-400 leading-relaxed mb-6 line-clamp-2">
+            메모리 주소의 개념부터 이중 포인터, 그리고 함수 포인터까지. 많은 이들이 포기하는 C언어의 꽃을 시각적 자료와 함께 파헤칩니다.
+          </p>
+          <a href="post.html" class="flex items-center gap-2 font-label text-sky-400 text-sm group-hover:gap-4 transition-all">
+            <span>Read More</span>
+            <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <article class="md:col-span-6 group cursor-pointer">
+      <div class="glass-panel rounded-xl overflow-hidden h-full flex flex-col transition-all duration-500 hover:bg-slate-900/80">
+        <div class="h-48 relative overflow-hidden bg-slate-900">
+          <img alt="Campus Life" class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" data-alt="Blurred background of a university library at night, soft glowing lamps on study tables, quiet and scholarly atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7amKYMY4mJHB9bcLEpk9EIIIyCxxlVhhJVWrQTRHLINyQVkrkDXiIe2LRee9LEDLuZE1nHC0DzOARYGg0QvMZG_SPZOGkd7uNqInicWiN92alKMlzAOHFDiAc9Ze4jjF1LIeZ6zDnV-IDEwoGknzxj0o_Xsm4Lmnt0qKYR7nF1XpN4Q6QUx-nd97maQOa7P_tb_WgjVC-iGzlWm6QnRtVuAoYXUsyVESLIXaH8_be9CJOmmvW_HBKXeKJhQITRSP3SweEwNtO4JE-"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
+        </div>
+        <div class="p-8">
+          <div class="flex items-center gap-4 mb-4">
+            <span class="font-label text-xs text-sky-400">2026. 03. 20</span>
+            <span class="font-label text-xs text-slate-500">5 min read</span>
+          </div>
+          <h2 class="text-2xl font-headline font-bold mb-4 group-hover:text-sky-400 transition-colors">대학교 신입생 첫 주차 회고</h2>
+          <p class="text-slate-400 leading-relaxed mb-6 line-clamp-2">
+            CS 전공자로서 마주한 첫 캠퍼스 라이프. 설렘과 혼란이 교차하는 첫 주간의 기록과 앞으로의 학습 목표를 정리했습니다.
+          </p>
+          <div class="flex items-center gap-2 font-label text-sky-400 text-sm group-hover:gap-4 transition-all">
+            <span>Read More</span>
+            <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="mt-16 flex justify-center items-center gap-4">
+    <button class="w-10 h-10 rounded-full glass-panel flex items-center justify-center text-slate-500 cursor-not-allowed">
+      <span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+    </button>
+    <span class="font-label text-sky-400 font-bold bg-sky-500/20 px-4 py-2 rounded-xl">01</span>
+    <button class="w-10 h-10 rounded-full glass-panel flex items-center justify-center text-on-surface hover:bg-sky-500/10 transition-colors">
+      <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+    </button>
+  </div>
+</main>
+
+<div class="fixed inset-y-0 left-0 z-[60] flex flex-col h-full w-80 bg-slate-950 transform -translate-x-full transition-transform duration-300 ease-in-out lg:hidden" id="drawer">
+  <div class="p-8 flex flex-col h-full">
+    <div class="flex items-center gap-4 mb-12">
+      <div class="w-12 h-12 rounded-xl bg-slate-900 border border-outline-variant/30 flex items-center justify-center overflow-hidden">
+        <img alt="Developer Avatar" class="w-full h-full object-cover" data-alt="Minimalist professional portrait of a young male software developer looking confident, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvyYsp1vspb7RUynRGUoVbhVIQJ3swAF9qaTGD4qhzQxb7gwQO0ytFE_5y7786yOHrmGzQyNWjLpfIU1yAFx9bwMCnsEo6z7Dji_XdAh6ucf0tPqmOxrK7tj-GG0j_IVdIBGxzfwlNq9zD5FMDNYHvOP-UmG1bajjdq0d8hv-EB65c7CxbE_TxDCVKSr8gD1atRSgTPEUEqKiIJMckzDPCFV8If7oXnbeDMBsVInzgGZbsQ6_Oy6yazK3ErbY6qNd_wFaVRlvsl8SA"/>
+      </div>
+      <div>
+        <h4 class="font-headline font-bold text-sky-400">CS Student</h4>
+        <p class="font-label text-[10px] text-slate-500 uppercase tracking-widest">The Ethereal Terminal</p>
+      </div>
+    </div>
+    <nav class="flex flex-col gap-2">
+      <a class="flex items-center gap-4 px-4 py-3 rounded-xl text-slate-400 hover:bg-slate-900 hover:text-white transition-all font-['Inter'] font-light" href="portfolio.html">
+        <span class="material-symbols-outlined text-xl" data-icon="folder_special">folder_special</span> Portfolio
+      </a>
+      <a class="flex items-center gap-4 px-4 py-3 rounded-xl text-slate-400 hover:bg-slate-900 hover:text-white transition-all font-['Inter'] font-light" href="#">
+        <span class="material-symbols-outlined text-xl" data-icon="school">school</span> Education
+      </a>
+      <a class="flex items-center gap-4 px-4 py-3 rounded-xl text-slate-400 hover:bg-slate-900 hover:text-white transition-all font-['Inter'] font-light" href="#">
+        <span class="material-symbols-outlined text-xl" data-icon="memory">memory</span> Tech Stack
+      </a>
+      <a class="flex items-center gap-4 px-4 py-3 rounded-xl text-sky-400 font-bold bg-slate-900/80 font-['Inter']" href="#">
+        <span class="material-symbols-outlined text-xl" data-icon="terminal">terminal</span> Open Source
+      </a>
+    </nav>
+    <div class="mt-auto pt-8 border-t border-slate-900">
+      <p class="font-label text-[10px] text-slate-600 tracking-widest">VERSION v1.0.4</p>
+    </div>
+  </div>
+</div>
+
+<footer class="w-full py-12 mb-20 md:mb-0 flex flex-col items-center gap-4 px-8 border-t border-slate-900/50 bg-slate-950 font-['Fira_Code'] text-xs text-slate-500">
+  <div class="flex gap-8 mb-4">
+    <a class="hover:text-sky-300 transition-colors opacity-80 hover:opacity-100" href="#">GitHub</a>
+    <a class="hover:text-sky-300 transition-colors opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+    <a class="hover:text-sky-300 transition-colors opacity-80 hover:opacity-100" href="#">RSS</a>
+  </div>
+  <p class="text-center opacity-80">© 2024 Ethereal Terminal. Built with Fira Code &amp; Inter.</p>
+</footer>
+
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center h-20 px-4 pb-safe bg-slate-950/60 backdrop-blur-xl z-50 rounded-t-xl shadow-[0_-10px_30px_rgba(0,0,0,0.3)]">
+  <a class="flex flex-col items-center justify-center text-slate-500 hover:bg-slate-800/50 transition-all active:scale-90 duration-150" href="index.html">
+    <span class="material-symbols-outlined" data-icon="home">home</span>
+    <span class="font-['Fira_Code'] text-[10px] uppercase tracking-widest mt-1">Home</span>
+  </a>
+  <a class="flex flex-col items-center justify-center text-slate-500 hover:bg-slate-800/50 transition-all active:scale-90 duration-150" href="portfolio.html">
+    <span class="material-symbols-outlined" data-icon="code_blocks">code_blocks</span>
+    <span class="font-['Fira_Code'] text-[10px] uppercase tracking-widest mt-1">Stack</span>
+  </a>
+  <a class="flex flex-col items-center justify-center bg-sky-500/20 text-sky-300 rounded-xl px-3 py-1 active:scale-90 duration-150" href="articles.html">
+    <span class="material-symbols-outlined" data-icon="description">description</span>
+    <span class="font-['Fira_Code'] text-[10px] uppercase tracking-widest mt-1">Articles</span>
+  </a>
+  <a class="flex flex-col items-center justify-center text-slate-500 hover:bg-slate-800/50 transition-all active:scale-90 duration-150" href="#">
+    <span class="material-symbols-outlined" data-icon="alternate_email">alternate_email</span>
+    <span class="font-['Fira_Code'] text-[10px] uppercase tracking-widest mt-1">Contact</span>
+  </a>
+</nav>
+
+</body>
+</html>

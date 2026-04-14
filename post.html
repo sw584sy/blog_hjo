@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;family=Fira+Code:wght@400;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#dae2fd",
+                    "tertiary": "#ffc176",
+                    "on-tertiary": "#472a00",
+                    "on-secondary-fixed-variant": "#214b61",
+                    "surface-tint": "#7bd0ff",
+                    "surface-dim": "#0b1326",
+                    "secondary": "#a4cce6",
+                    "on-primary-container": "#004965",
+                    "on-primary-fixed": "#001e2c",
+                    "outline": "#87929a",
+                    "on-tertiary-container": "#613b00",
+                    "on-background": "#dae2fd",
+                    "inverse-on-surface": "#283044",
+                    "on-primary": "#00354a",
+                    "surface-container-lowest": "#060e20",
+                    "surface-container-high": "#222a3d",
+                    "surface": "#0b1326",
+                    "on-tertiary-fixed": "#2a1700",
+                    "on-error-container": "#ffdad6",
+                    "surface-variant": "#2d3449",
+                    "on-secondary": "#023449",
+                    "surface-container": "#171f33",
+                    "background": "#0b1326",
+                    "inverse-primary": "#00668a",
+                    "on-secondary-container": "#92bad4",
+                    "tertiary-container": "#f1a02b",
+                    "outline-variant": "#3e484f",
+                    "secondary-fixed-dim": "#a4cce6",
+                    "on-secondary-fixed": "#001e2c",
+                    "surface-bright": "#31394d",
+                    "secondary-fixed": "#c4e7ff",
+                    "on-error": "#690005",
+                    "primary-fixed-dim": "#7bd0ff",
+                    "error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "on-primary-fixed-variant": "#004c69",
+                    "tertiary-fixed-dim": "#ffb960",
+                    "tertiary-fixed": "#ffddb8",
+                    "surface-container-highest": "#2d3449",
+                    "surface-container-low": "#131b2e",
+                    "primary-fixed": "#c4e7ff",
+                    "primary-container": "#38bdf8",
+                    "inverse-surface": "#dae2fd",
+                    "on-surface-variant": "#bdc8d1",
+                    "primary": "#8ed5ff",
+                    "error": "#ffb4ab",
+                    "secondary-container": "#214b61"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Space Grotesk"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        pre code { font-family: 'Fira Code', monospace; }
+        .glass-panel {
+            background: rgba(23, 31, 51, 0.6);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30">
+<header class="fixed top-0 w-full z-50 bg-slate-950/60 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sky-400">terminal</span>
+<span class="font-['Fira_Code'] font-bold text-sky-400 text-lg tracking-tight">&lt; STUDENT /&gt;</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-slate-400 hover:text-sky-300 transition-colors duration-300 font-['Fira_Code'] text-sm" href="#">Portfolio</a>
+<a class="text-sky-400 font-bold hover:text-sky-300 transition-colors duration-300 font-['Fira_Code'] text-sm" href="#">Articles</a>
+<a class="text-slate-400 hover:text-sky-300 transition-colors duration-300 font-['Fira_Code'] text-sm" href="#">Tech Stack</a>
+</nav>
+<button class="material-symbols-outlined text-slate-400 active:scale-95 transition-transform">menu</button>
+</header>
+<main class="pt-32 pb-24 px-6 md:px-0 max-w-4xl mx-auto">
+<div class="mb-12 space-y-6">
+<div class="flex items-center gap-2 text-primary font-['Fira_Code'] text-sm tracking-widest uppercase">
+<span class="px-3 py-1 bg-secondary-container/30 rounded-full text-on-secondary-container">C Language</span>
+<span>•</span>
+<time datetime="2024-05-20">May 20, 2024</time>
+</div>
+<h1 class="text-4xl md:text-6xl font-headline font-bold text-on-surface leading-tight tracking-tight">
+                C언어 포인터 완벽 이해하기
+            </h1>
+<p class="text-xl text-on-surface-variant font-light max-w-2xl leading-relaxed">
+                메모리 구조의 핵심, 주소값의 마법인 포인터를 깊게 파고들어 로우 레벨 프로그래밍의 본질을 파헤칩니다.
+            </p>
+</div>
+<div class="relative w-full aspect-video rounded-xl overflow-hidden mb-16 shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Abstract visualization of computer memory grid with glowing digital connections in shades of deep navy and electric sky blue" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXKJQQ_xtzXZxpgnIO-eIYucLF8m5iSYfK97hJEgesVrQPI3VU9LXIMu1KNCpw7o49kg3FZ9GvYY6d-4psiil6MopAfFzEgXjPt_SBI4ite9JlRCG8KwrPA0I7ctryrIo7oTLWZcpp3T52_RJKNKvWkFrqfJRIGWRbFqM4hjN_J-DF818vNnOQoJm0tb8RnnzcgGXwwhZc2_jCpcsdsu1_Mxc2rqUll-HMrdQWl3VI5Df4a2K59nSBGCHSgbUrBnYevba84YxOUhnS"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<article class="prose prose-invert prose-sky max-w-none space-y-12">
+<section class="space-y-4">
+<h2 class="text-2xl font-headline font-bold flex items-center gap-3">
+<span class="w-8 h-px bg-primary-container"></span>
+                    포인터의 본질: 주소
+                </h2>
+<p class="text-on-surface-variant leading-relaxed text-lg">
+                    C언어에서 포인터는 단순한 변수가 아닙니다. 그것은 컴퓨터 하드웨어의 가장 근본적인 자원인 **메모리**를 직접 제어할 수 있는 열쇠입니다. 모든 데이터는 메모리 상의 특정 '번지'에 저장되며, 포인터는 바로 이 번지수를 값으로 가집니다.
+                </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 py-6">
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-primary">
+<h4 class="font-headline font-bold text-primary mb-2">Stack Memory</h4>
+<p class="text-sm text-slate-400">함수 호출과 지역 변수가 관리되는 영역입니다. LIFO 구조로 작동하며 매우 빠릅니다.</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-tertiary">
+<h4 class="font-headline font-bold text-tertiary mb-2">Heap Memory</h4>
+<p class="text-sm text-slate-400">동적 할당이 이루어지는 영역입니다. 프로그래머가 직접 수명을 관리해야 합니다.</p>
+</div>
+</div>
+</section>
+<section class="space-y-4">
+<h3 class="text-xl font-headline font-bold text-on-surface italic">코드 예제: 선언과 역참조</h3>
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-highest shadow-inner">
+<div class="flex items-center justify-between px-4 py-2 bg-slate-900/50">
+<span class="font-['Fira_Code'] text-xs text-slate-500 uppercase">pointer_basics.c</span>
+<div class="flex gap-1.5">
+<div class="w-2.5 h-2.5 rounded-full bg-red-500/30"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-yellow-500/30"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-green-500/30"></div>
+</div>
+</div>
+<pre class="p-6 overflow-x-auto"><code class="text-sm leading-relaxed text-sky-100">#include &lt;stdio.h&gt;
+
+int main() {
+    int num = 42;
+    int *ptr = &amp;num; // ptr stores the address of num
+
+    printf("Value of num: %d\n", num);
+    printf("Address of num: %p\n", (void*)&amp;num);
+    printf("Value stored in ptr: %p\n", (void*)ptr);
+    printf("Value pointed by ptr: %d\n", *ptr);
+
+    return 0;
+}</code></pre>
+</div>
+</section>
+<section class="space-y-4">
+<h2 class="text-2xl font-headline font-bold flex items-center gap-3">
+<span class="w-8 h-px bg-primary-container"></span>
+                    포인터 연산의 위험성
+                </h2>
+<p class="text-on-surface-variant leading-relaxed text-lg">
+                    강력한 힘에는 책임이 따릅니다. 잘못된 주소 접근은 <code class="bg-surface-container-highest px-2 py-0.5 rounded text-primary font-['Fira_Code'] text-sm">Segmentation Fault</code>를 유발하며 시스템을 불안정하게 만들 수 있습니다. 특히 널 포인터(NULL Pointer)에 대한 예외 처리는 프로그래머의 필수 소양입니다.
+                </p>
+</section>
+</article>
+<div class="mt-20 pt-12 border-t border-outline-variant/20 flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="flex flex-col gap-2 items-center md:items-start">
+<span class="font-headline font-bold text-on-surface">Share this article</span>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 px-6 py-2 bg-slate-900 rounded-xl hover:bg-slate-800 transition-all active:scale-95 group">
+<span class="material-symbols-outlined text-sky-400">share</span>
+<span class="font-['Fira_Code'] text-sm text-slate-300">Twitter</span>
+</button>
+<button class="flex items-center gap-2 px-6 py-2 bg-slate-900 rounded-xl hover:bg-slate-800 transition-all active:scale-95 group">
+<span class="material-symbols-outlined text-white">code</span>
+<span class="font-['Fira_Code'] text-sm text-slate-300">GitHub</span>
+</button>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl flex items-center gap-6 max-w-sm">
+<img class="w-16 h-16 rounded-full object-cover border-2 border-primary/20" data-alt="Portrait of a young computer scientist in a dark room with subtle neon blue ambient lighting, focused professional look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDv7uG3wD7-H8yaIMQTvxjLaAC7b0Mub_ATs6tVqv1WQHibsR7nfU6JL4dAcubunna1fhVKRNN_oHbgOV_PWfad0JO7uD5GYbm0Re4sq_2dex2rTAhpQHURgQ5uYnAI0z93aAXyWl8G6GyE8bMPEg4MU9a1tnwIbwOo3EX9EWIME9p1Qp9yi4KGiWxmoRpQhdrKfZ3GEuoqn1Q6kNsboCRHfkp_efI3FidoSzw6EKR6JC9mt0XBPHpvaXBkU2ak_NrLeb4zCTuKw9nx"/>
+<div>
+<h4 class="font-headline font-bold text-on-surface">CS Student</h4>
+<p class="text-xs text-slate-500 font-['Fira_Code']">The Ethereal Terminal v1.0.4</p>
+</div>
+</div>
+</div>
+</main>
+<footer class="w-full py-12 mb-20 md:mb-0 bg-slate-950 flex flex-col items-center gap-4 px-8 border-t border-slate-900/50">
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-sky-300 transition-colors font-['Fira_Code'] text-xs" href="#">GitHub</a>
+<a class="text-slate-500 hover:text-sky-300 transition-colors font-['Fira_Code'] text-xs" href="#">LinkedIn</a>
+<a class="text-slate-500 hover:text-sky-300 transition-colors font-['Fira_Code'] text-xs" href="#">RSS</a>
+</div>
+<p class="font-['Fira_Code'] text-xs text-slate-500 opacity-80 hover:opacity-100 transition-opacity">
+            © 2024 Ethereal Terminal. Built with Fira Code &amp; Inter.
+        </p>
+</footer>
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center h-20 px-4 pb-safe bg-slate-950/60 backdrop-blur-xl z-50 rounded-t-xl shadow-[0_-10px_30px_rgba(0,0,0,0.3)]">
+<div class="flex flex-col items-center justify-center text-slate-500 hover:bg-slate-800/50 transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Fira_Code'] text-[10px] uppercase tracking-widest mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 hover:bg-slate-800/50 transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined">code_blocks</span>
+<span class="font-['Fira_Code'] text-[10px] uppercase tracking-widest mt-1">Stack</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-sky-500/20 text-sky-300 rounded-xl px-3 py-1 active:scale-90 duration-150">
+<span class="material-symbols-outlined">description</span>
+<span class="font-['Fira_Code'] text-[10px] uppercase tracking-widest mt-1">Articles</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 hover:bg-slate-800/50 transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined">alternate_email</span>
+<span class="font-['Fira_Code'] text-[10px] uppercase tracking-widest mt-1">Contact</span>
+</div>
+</nav>
+</body></html>
